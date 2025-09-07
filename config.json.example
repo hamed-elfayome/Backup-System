@@ -1,0 +1,20 @@
+{
+  "backup_directory": "/path/to/backups",
+  "temp_directory": "/path/to/temp",
+  "log_directory": "/path/to/logs",
+  "db_path": "/path/to/backups.sqlite",
+  "ssh": {
+    "timeout": 30
+  },
+  "telegram": {
+    "bot_token": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+    "chat_id": "YOUR_TELEGRAM_CHAT_ID_HERE"
+  },
+  "disk_space_warning_threshold": 85,
+  "always_send_report": true,
+  "quiet_when_healthy": false,
+  "download_timeout": 120,
+  "max_retries": 3,
+  "max_workers": 10,
+  "health_max_workers": 2
+}

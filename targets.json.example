@@ -1,0 +1,38 @@
+{
+  "targets": [
+    {
+      "id": 1,
+      "name": "bunny_storage",
+      "type": "bunny",
+      "credentials": {
+        "storage_zone": "YOUR_STORAGE_ZONE",
+        "access_read_key": "YOUR_BUNNY_READ_KEY",
+        "access_write_key": "YOUR_BUNNY_WRITE_KEY",
+        "host": "storage.bunnycdn.com"
+      },
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "number_of_shots": 3,
+      "active": false
+    },
+    {
+      "id": 2,
+      "name": "webserver1",
+      "type": "website",
+      "credentials": {
+        "host": "YOUR_SERVER_IP_OR_HOSTNAME",
+        "user": "YOUR_SSH_USERNAME",
+        "port": "22",
+        "key": "PATH_TO_PRIVATE_KEY_FILE",
+        "sudo_password": "YOUR_SUDO_PASSWORD"
+      },
+      "paths": [
+        "/var/www",
+        "/etc/nginx",
+        "/etc/php"
+      ],
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "number_of_shots": 7,
+      "active": true
+    }
+  ]
+}
